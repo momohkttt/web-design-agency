@@ -58,6 +58,7 @@ footer {
 	.tile-image {
 		width: 300px;
 		float: left;
+		margin-right: 3.2em;
 	}
 
 	.card-title {
