@@ -32,7 +32,7 @@ footer {
 	width: 100%;
 }
 
-@media (min-width: 681px) and (max-width: 1400px) {
+@media (min-width: 681px) and (max-width: 1072px) {
 	h1 {
 		font-size: 5rem;
 		text-align: left;
@@ -65,7 +65,7 @@ footer {
 	}
 }
 
-@media (min-width: 1400px) {
+@media (min-width: 1073px) {
 	h1 {
 		font-size: 5rem;
 		text-align: left;
